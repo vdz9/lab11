@@ -1,0 +1,9 @@
+
+tmp/
+*.o
+*.tar.gz
+*.zip
+*.tgz
+
+install/
+ngrok
